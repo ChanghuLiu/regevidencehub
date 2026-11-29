@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Sound Meter: Decibel & Noise for Android.">
+  <meta name="theme-color" content="#08111c">
+  <link rel="canonical" href="https://regevidencehub.com/sound-meter/privacy/">
+  <title>Sound Meter: Decibel &amp; Noise — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.65 system-ui, sans-serif; background:#08111c; color:#edf4fb; }
+    * { box-sizing:border-box; }
+    body { max-width:800px; margin:0 auto; padding:clamp(20px,5vw,48px) clamp(16px,4vw,28px) 72px; }
+    h1,h2 { line-height:1.2; color:#69f0ce; }
+    h1 { font-size:clamp(1.8rem,6vw,2.5rem); }
+    h2 { margin-top:2rem; font-size:1.25rem; }
+    a { color:#70c8ff; overflow-wrap:anywhere; }
+    .card { padding:clamp(16px,4vw,24px); border:1px solid #244252; border-radius:18px; background:#101f2d; }
+    .muted { color:#bdd0dc; }
+    code { overflow-wrap:anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="/">RegEvidenceHub</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="muted"><strong>Effective date: November 29, 2026</strong></p>
+  <p>This policy applies to Sound Meter: Decibel &amp; Noise for Android, package <code>com.soundmeter.decibel.noise</code>, provided by <strong>Technologies RegEvidence inc.</strong></p>
+
+  <section class="card" aria-label="Summary">
+    <strong>In brief:</strong> the app measures sound locally using the device microphone. It processes PCM audio in memory and does not save or upload raw audio. Derived measurements, settings and details you enter are kept in app-private storage. Release 0.1.0 (code 1) has no account, developer-operated server, analytics, advertising SDK, network permission or ad requests.
+  </section>
+
+  <h2>Microphone and audio measurements</h2>
+  <p>The app requests Android microphone permission only when you start a measurement. While a measurement is active, PCM audio is read into memory to calculate sound-level values and then discarded. The app does not create an audio recording, retain raw PCM, or send audio to Technologies RegEvidence inc. or another server. If you deny or revoke microphone permission, measurement cannot run until permission is granted.</p>
+  <p>The app uses Android audio-input information to select and monitor the active microphone path and to detect input interruptions. It does not request location permission. Any place label in a measurement is typed by you; it is not obtained from GPS.</p>
+
+  <h2>Local history and information you enter</h2>
+  <p>Completed measurement summaries and trend samples, measurement settings, calibration values, and optional names, notes and place labels are stored in a Room database or app-private preferences on your device. These items are not uploaded. You can delete saved measurement entries in the app. Clearing app storage or uninstalling the app also removes its local data.</p>
+  <p>The calibration setting is a user-entered offset based on a reference meter. It does not certify the phone microphone or make a measurement legally or professionally accredited. Uncalibrated values are shown as dBFS; calibrated dB SPL values are estimates and depend on the phone, microphone input path and reference conditions.</p>
+
+  <h2>PDF, CSV and sharing</h2>
+  <p>When you choose an export, the app writes the selected report to temporary app-private cache storage and opens Android's sharing interface. The file can include measurement dates, levels, weighting, calibration conditions and any name, note or place label you entered. If you choose another app or destination, that recipient receives the shared file and handles it under its own privacy practices. The app does not control copies made by recipients. Temporary exports may remain in app cache until Android clears them or the app is uninstalled.</p>
+
+  <h2>Advertising, SDKs and network access</h2>
+  <p>Release 0.1.0 (code 1) does not include Google Mobile Ads or Google's User Messaging Platform (UMP). It does not initialize advertising or consent SDKs, request consent information, load ads, use Advertising ID, or make app network requests. Its Release manifest does not declare Internet or Advertising ID permission. The core measurement, history and report features work offline.</p>
+  <p>Development Debug builds include Google's Mobile Ads and UMP SDKs solely to test consent flows and Google's official test ads. Debug builds are not the Google Play Release build and use test ad units. No production ad request is enabled in this Release.</p>
+  <p>If a future Release adds advertising, consent services or another network feature, we will review the actual SDK data behavior and update this policy and the Google Play disclosures before enabling it.</p>
+
+  <h2>Retention, security and your choices</h2>
+  <p>Local app data remains on your device until you delete history, clear the app's storage, or uninstall it. Android's app sandbox restricts access by other apps, but the app does not add separate database encryption. Reports you share may be copied by the destination you choose. Do not include sensitive personal information in measurement notes or place labels.</p>
+
+  <h2>Audience</h2>
+  <p>Sound Meter is a general-purpose utility intended for adults. It is not designed for children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>We will update this page if the app's features, SDKs or data handling change. The effective date above identifies the current version of this policy.</p>
+  <p>Privacy questions or requests: <a href="mailto:selena@regevidencehub.com">selena@regevidencehub.com</a>. Website: <a href="https://regevidencehub.com/">regevidencehub.com</a>.</p>
+  <p><a href="/sound-meter/terms/">Terms of Use</a></p>
+</main>
+</body>
+</html>
