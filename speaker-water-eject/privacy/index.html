@@ -28,7 +28,7 @@
   <p>This policy applies to Speaker Cleaner: Water Eject for Android, package <code>com.speaker.water.eject</code>, provided by <strong>Technologies RegEvidence inc.</strong></p>
 
   <section class="card" aria-label="Summary">
-    <strong>In brief:</strong> the app creates short tones on your device and has no account or developer-operated app server. Session history, settings and your own listening impressions stay in app-private storage. Version 0.1.0 (code 1) includes Google Mobile Ads and UMP libraries, but its Release build does not initialize Google Mobile Ads or request or show ads. It does request current consent information from UMP at app launch so it can display applicable privacy messages and options.
+    <strong>In brief:</strong> the app creates short tones on your device and has no account or developer-operated app server. Session history, settings and your own listening impressions stay in app-private storage. Version 0.1.1 (code 2) handles app data locally. Its Release build includes neither Google Mobile Ads nor UMP, has no Internet permission, and makes no advertising or consent-information network requests.
   </section>
 
   <h2>Information handled on your device</h2>
@@ -36,14 +36,14 @@
   <p>Settings, session history (up to 50 entries), and the before/after clarity choices you enter are stored in app-private preferences on your device. The clarity choices are your subjective impressions; the app does not measure speaker quality. These records are not uploaded to a developer server. Clearing app storage or uninstalling the app removes them.</p>
   <p>The app does not require an account and does not request microphone, contacts, camera, or precise-location permission. It does not include a developer-operated analytics or advertising server.</p>
 
-  <h2>Google consent and advertising SDKs</h2>
-  <p>The app includes Google User Messaging Platform (UMP) 4.0.0 and Google Mobile Ads Next-Gen 1.7.0. At app launch, UMP requests an updated consent status and checks whether a privacy-options entry point is required. If a message configured for the AdMob app applies, UMP can display it. Settings provides the privacy-options control when UMP requires it. The app continues to provide its audio tools if consent is unavailable or declined.</p>
-  <p>In the current Release build, ad requests are disabled: Google Mobile Ads is not initialized, and no banner or rewarded ad is requested or served. Debug builds use Google's official test ad units. The Release merged manifest removes the Advertising ID permission; this variant does not initialize Mobile Ads or use Advertising ID. This description is specific to version 0.1.0 (code 1).</p>
-  <p>If a later reviewed version enables Google Mobile Ads, the SDK may process data described in Google’s GMA Next-Gen disclosure for advertising, analytics and fraud prevention. That disclosure currently lists a different SDK version number from the 1.7.0 dependency used here, so the applicable disclosures must be reconciled against the exact future SDK version and configuration. Data handling can vary with SDK version, settings, region and privacy choices. We will update this policy and Play Data Safety answers before enabling ads.</p>
-  <p>Google's current information: <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Play data disclosure</a>, <a href="https://developers.google.com/admob/android/next-gen/privacy">UMP privacy and consent setup</a>, <a href="https://developers.google.com/admob/android/privacy/gdpr">EEA, UK and Switzerland disclosures</a>, <a href="https://developers.google.com/admob/android/privacy/us-iab-support">US state disclosures</a>, and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <h2>Advertising and development builds</h2>
+  <p>Version 0.1.1 (code 2) Release does not include Google Mobile Ads or UMP. It does not initialize those SDKs, send consent-information requests, load ads, or display banner or rewarded ads. Its merged manifest has no Internet or Advertising ID permission. Audio tools and local records work without a network connection.</p>
+  <p>Google Mobile Ads and UMP are included only in the Debug build used during development. That build uses Google's official test ad units and exercises consent messages; it is not the Release build distributed through Google Play. The Release app does not request or use Advertising ID.</p>
+  <p>If a future reviewed Release enables ads or a consent SDK, we will reassess its actual data flows, update this policy and Play Data Safety answers, and publish those changes before enabling the feature.</p>
+  <p>Google's current information for a future ads-enabled release: <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Play data disclosure</a>, <a href="https://developers.google.com/admob/android/next-gen/privacy">UMP privacy and consent setup</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
   <h2>Retention and choices</h2>
-  <p>Your local settings, history and listening impressions remain in the app until you clear app storage or uninstall it. UMP consent information and choices are stored and refreshed by Google's consent SDK. Where UMP says privacy options are required, you can open them in Settings. This Release does not request or use Advertising ID.</p>
+  <p>Your local settings, history and listening impressions remain in the app until you clear app storage or uninstall it. The Release app does not store advertising consent choices because it does not include UMP. This Release does not request or use Advertising ID.</p>
 
   <h2>Children</h2>
   <p>The app is a general audio utility and is not designed for children. The intended Google Play target audience is adults aged 18 and older.</p>
