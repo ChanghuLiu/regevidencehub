@@ -32,11 +32,11 @@
   </section>
 
   <h2>Motion sensor measurements</h2>
-  <p>The app uses the device's linear-acceleration sensor when available. If it is unavailable, the app uses the accelerometer and estimates/removes gravity in software. The app requests no runtime sensor permission and does not request microphone, camera, contacts or location access. Measurements run in the foreground; the app pauses a measurement when it leaves the foreground.</p>
+  <p>The app uses the device's linear-acceleration sensor when available. If it is unavailable, the app uses the accelerometer and estimates/removes gravity in software. The app requests no runtime sensor permission and does not request microphone, camera, contacts or device-location access. Measurements run in the foreground; the app pauses a measurement when it leaves the foreground.</p>
   <p>Sensor samples are processed in memory to calculate acceleration values and a frequency estimate. The app does not record audio, collect location, or send sensor samples to Technologies RegEvidence inc. or a server.</p>
 
   <h2>Local history and deletion</h2>
-  <p>When you tap Stop &amp; Save, the app stores the measurement time and duration, sensor description, observed sample rate, acceleration summary and a bounded trace of X/Y/Z samples in a Room database in the app's private storage on your device. You can delete saved entries from History. Clearing app storage or uninstalling the app removes its local data. The current Release manifest disables Android app backup.</p>
+  <p>When you tap Stop &amp; Save, the app stores the measurement time and duration, sensor description, observed sample rate, acceleration summary and a bounded trace of X/Y/Z samples in a Room database in the app's private storage on your device. You may also enter a session name, a manually typed location label or notes; these are stored with that local session. The app does not request device-location permission or read GPS. You can search, edit or delete saved entries in History. Clearing app storage or uninstalling the app removes its local data. Release backup and device-transfer rules exclude app data.</p>
 
   <h2>PDF/CSV reports and sharing</h2>
   <p>If you choose PDF or CSV for a saved measurement, the app creates the report in temporary cache storage on your device and opens Android's Sharesheet. The app does not upload the report to a developer-operated server. Sharing is optional; if you choose another app or recipient, that recipient's handling is governed by its own privacy terms. Temporary report files may remain in the app cache until Android or the app removes them.</p>
