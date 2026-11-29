@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy Policy for Vibration Meter: Seismometer for Android.">
+  <meta name="theme-color" content="#08111c">
+  <link rel="canonical" href="https://regevidencehub.com/vibration-meter/privacy/">
+  <title>Vibration Meter: Seismometer — Privacy Policy</title>
+  <style>
+    :root { color-scheme: light dark; font: 16px/1.65 system-ui, sans-serif; background:#08111c; color:#edf4fb; }
+    * { box-sizing:border-box; }
+    body { max-width:800px; margin:0 auto; padding:clamp(20px,5vw,48px) clamp(16px,4vw,28px) 72px; }
+    h1,h2 { line-height:1.2; color:#69f0ce; }
+    h1 { font-size:clamp(1.8rem,6vw,2.5rem); }
+    h2 { margin-top:2rem; font-size:1.25rem; }
+    a { color:#70c8ff; overflow-wrap:anywhere; }
+    .card { padding:clamp(16px,4vw,24px); border:1px solid #244252; border-radius:18px; background:#101f2d; }
+    .muted { color:#bdd0dc; }
+    code { overflow-wrap:anywhere; }
+  </style>
+</head>
+<body>
+<main>
+  <p><a href="/">RegEvidenceHub</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="muted"><strong>Effective date: November 29, 2026</strong></p>
+  <p>This policy applies to Vibration Meter: Seismometer for Android, package <code>com.vibration.meter.detector</code>, provided by <strong>Technologies RegEvidence inc.</strong></p>
+
+  <section class="card" aria-label="Summary">
+    <strong>In brief:</strong> the app reads motion-sensor data only while you start a foreground measurement. Derived measurements and a bounded trace are saved locally only when you choose Stop &amp; Save. The current Release candidate has no account, developer-operated server, analytics, advertising SDK, Internet permission or ad requests.
+  </section>
+
+  <h2>Motion sensor measurements</h2>
+  <p>The app uses the device's linear-acceleration sensor when available. If it is unavailable, the app uses the accelerometer and estimates/removes gravity in software. The app requests no runtime sensor permission and does not request microphone, camera, contacts or location access. Measurements run in the foreground; the app pauses a measurement when it leaves the foreground.</p>
+  <p>Sensor samples are processed in memory to calculate acceleration values and a frequency estimate. The app does not record audio, collect location, or send sensor samples to Technologies RegEvidence inc. or a server.</p>
+
+  <h2>Local history and deletion</h2>
+  <p>When you tap Stop &amp; Save, the app stores the measurement time and duration, sensor description, observed sample rate, acceleration summary and a bounded trace of X/Y/Z samples in a Room database in the app's private storage on your device. You can delete saved entries from History. Clearing app storage or uninstalling the app removes its local data. The current Release manifest disables Android app backup.</p>
+
+  <h2>Network, advertising and SDKs</h2>
+  <p>Release 0.1.0 (code 1) does not include Google Mobile Ads or Google's User Messaging Platform (UMP). It does not initialize advertising or consent SDKs, request consent information, load ads, use Advertising ID, or make app network requests. Its Release manifest does not declare Internet or Advertising ID permission. Measurement and history work offline.</p>
+  <p>Development Debug builds include the Google Mobile Ads SDK with Google's official test App ID for development. Debug builds are not the Google Play Release build; no production ad requests are enabled. If a future Release adds advertising or another network feature, we will review the actual SDK data behavior and update this policy and the Play disclosures before enabling requests.</p>
+
+  <h2>Measurement limitations</h2>
+  <p>Readings depend on your device's sensor, orientation, mounting, sensor filtering, observed sampling rate and conditions. Values are consumer reference estimates, not calibrated instrument measurements. They are not earthquake warnings, seismic magnitude, building-safety assessments, industrial diagnosis, legal evidence or emergency advice.</p>
+
+  <h2>Retention and contact</h2>
+  <p>Local history remains on your device until you delete entries, clear app storage or uninstall the app. Android's app sandbox restricts access by other apps; the app does not add separate database encryption.</p>
+  <p>Privacy questions or requests: <a href="mailto:selena@regevidencehub.com">selena@regevidencehub.com</a>. Website: <a href="https://regevidencehub.com/">regevidencehub.com</a>.</p>
+  <p><a href="/vibration-meter/terms/">Terms of Use</a></p>
+</main>
+</body>
+</html>
