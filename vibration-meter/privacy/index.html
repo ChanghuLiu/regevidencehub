@@ -24,11 +24,11 @@
 <main>
   <p><a href="/">RegEvidenceHub</a></p>
   <h1>Privacy Policy</h1>
-  <p class="muted"><strong>Effective date: November 29, 2026</strong></p>
+  <p class="muted"><strong>Effective date: December 8, 2026</strong></p>
   <p>This policy applies to Vibration Meter: Seismometer for Android, package <code>com.vibration.meter.detector</code>, provided by <strong>Technologies RegEvidence inc.</strong></p>
 
   <section class="card" aria-label="Summary">
-    <strong>In brief:</strong> the app reads motion-sensor data only while you start a foreground measurement. Derived measurements and a bounded trace are saved locally only when you choose Stop &amp; Save. You can create a PDF or CSV from a saved measurement and choose whether to share it with another app. Release 0.1.1 has no account, developer-operated server, analytics, advertising SDK, Internet permission or ad requests.
+    <strong>In brief:</strong> the app reads motion-sensor data only while you start a foreground measurement. Derived measurements and a bounded trace are saved locally only when you choose Stop &amp; Save. You can create a PDF or CSV and choose whether to share it. Release 0.2.1 (code 12) includes Google Mobile Ads (AdMob) and Google's User Messaging Platform (UMP). An interstitial ad may appear before an eligible measurement starts; close it to continue. If an ad is unavailable or consent does not allow a request, measurement proceeds without an ad. Banner and optional rewarded ads are available on History and Compare.
   </section>
 
   <h2>Motion sensor measurements</h2>
@@ -42,8 +42,10 @@
   <p>If you choose PDF or CSV for a saved measurement, the app creates the report in temporary cache storage on your device and opens Android's Sharesheet. The app does not upload the report to a developer-operated server. Sharing is optional; if you choose another app or recipient, that recipient's handling is governed by its own privacy terms. Temporary report files may remain in the app cache until Android or the app removes them.</p>
 
   <h2>Network, advertising and SDKs</h2>
-  <p>Release 0.1.1 (code 2) does not include Google Mobile Ads or Google's User Messaging Platform (UMP). It does not initialize advertising or consent SDKs, request consent information, load ads, use Advertising ID, or make app network requests. Its Release manifest does not declare Internet or Advertising ID permission. Measurement, history and report creation work offline.</p>
-  <p>Development Debug builds include the Google Mobile Ads SDK with Google's official test App ID for development. Debug builds are not the Google Play Release build; no production ad requests are enabled. If a future Release adds advertising or another network feature, we will review the actual SDK data behavior and update this policy and the Play disclosures before enabling requests.</p>
+  <p>Release 0.2.1 (code 12) includes Google Mobile Ads SDK 25.5.0 (AdMob) and User Messaging Platform SDK 4.0.0 (UMP). UMP obtains consent information and presents required privacy choices before ad requests. Ad requests are made only when Google's consent status permits them. The app does not initialize Firebase Analytics, Crashlytics, or a developer-operated analytics or advertising service.</p>
+  <p>AdMob may automatically collect and share with Google information such as IP address (which may be used to estimate general location), app interactions (including app launches, taps and ad views), diagnostics, and device or other identifiers (including Advertising ID when available). Google may process this information for advertising, analytics, fraud prevention and security. Ad SDK network traffic is encrypted in transit. Google may use identifiers and other information according to its own disclosures and the consent choices available in the app. See <a href="https://policies.google.com/privacy">Google's Privacy Policy</a> and <a href="https://developers.google.com/admob/android/privacy/play-data-disclosure">Google's AdMob data disclosure</a>.</p>
+  <p>An interstitial may be shown before a measurement begins on eligible Start measurement taps. It is not shown during countdown or an active measurement. Closing the ad continues to measurement; if the ad cannot load or show, measurement continues without it. Banners and an optional rewarded ad are limited to History and Compare. Debug builds use Google's test ad units; Release uses this app's AdMob ad units.</p>
+  <p>Measurement samples, saved sessions and reports remain on-device unless you choose to share a report. Google SDK data handling and the choices available to you are governed by Google's disclosures and the consent controls shown in the app.</p>
 
   <h2>Measurement limitations</h2>
   <p>Readings depend on your device's sensor, orientation, mounting, sensor filtering, observed sampling rate and conditions. Values are consumer reference estimates, not calibrated instrument measurements. They are not earthquake warnings, seismic magnitude, building-safety assessments, industrial diagnosis, legal evidence or emergency advice.</p>
