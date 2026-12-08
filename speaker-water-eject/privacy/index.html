@@ -24,11 +24,11 @@
 <main>
   <p><a href="/">RegEvidenceHub</a></p>
   <h1>Privacy Policy</h1>
-  <p class="muted"><strong>Effective date: November 28, 2026</strong></p>
+  <p class="muted"><strong>Effective date: December 8, 2026</strong></p>
   <p>This policy applies to Speaker Cleaner: Water Eject for Android, package <code>com.speaker.water.eject</code>, provided by <strong>Technologies RegEvidence inc.</strong></p>
 
   <section class="card" aria-label="Summary">
-    <strong>In brief:</strong> the app creates short tones on your device and has no account or developer-operated app server. Session history, settings and your own listening impressions stay in app-private storage. Version 0.1.1 (code 2) handles app data locally. Its Release build includes neither Google Mobile Ads nor UMP, has no Internet permission, and makes no advertising or consent-information network requests.
+    <strong>In brief:</strong> the app creates short tones on your device and has no account or developer-operated app server. Session history, settings and your own listening impressions stay in app-private storage. Version 0.1.2 (code 3) uses Google's User Messaging Platform (UMP) to update privacy choices and Google Mobile Ads (GMA) to request ads when UMP permits them. Ads can appear before a tone session and in the app's banner/rewarded placements.
   </section>
 
   <h2>Information handled on your device</h2>
@@ -36,14 +36,14 @@
   <p>Settings, session history (up to 50 entries), and the before/after clarity choices you enter are stored in app-private preferences on your device. The clarity choices are your subjective impressions; the app does not measure speaker quality. These records are not uploaded to a developer server. Clearing app storage or uninstalling the app removes them.</p>
   <p>The app does not require an account and does not request microphone, contacts, camera, or precise-location permission. It does not include a developer-operated analytics or advertising server.</p>
 
-  <h2>Advertising and development builds</h2>
-  <p>Version 0.1.1 (code 2) Release does not include Google Mobile Ads or UMP. It does not initialize those SDKs, send consent-information requests, load ads, or display banner or rewarded ads. Its merged manifest has no Internet or Advertising ID permission. Audio tools and local records work without a network connection.</p>
-  <p>Google Mobile Ads and UMP are included only in the Debug build used during development. That build uses Google's official test ad units and exercises consent messages; it is not the Release build distributed through Google Play. The Release app does not request or use Advertising ID.</p>
-  <p>If a future reviewed Release enables ads or a consent SDK, we will reassess its actual data flows, update this policy and Play Data Safety answers, and publish those changes before enabling the feature.</p>
-  <p>Google's current information for a future ads-enabled release: <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Play data disclosure</a>, <a href="https://developers.google.com/admob/android/next-gen/privacy">UMP privacy and consent setup</a>, <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <h2>Google consent and advertising SDKs</h2>
+  <p>The app uses Google User Messaging Platform (UMP) 4.0.0 and Google Mobile Ads Next-Gen (GMA) 1.7.0. At app launch, UMP requests the latest consent status, presents any applicable privacy message, and determines whether a privacy-options entry point is required. Your privacy choices are stored on the device by UMP and are used to communicate your consent or opt-out signals to Google. Settings exposes privacy choices when UMP says they are required. If consent information cannot be refreshed or ads are not eligible, the requested tone still starts without an ad.</p>
+  <p>When an eligible ad is requested, GMA automatically transmits the device IP address (which Google may use to estimate general location), ad and app interactions such as launches, taps and views, SDK/app diagnostics, and device/account identifiers such as Advertising ID and App Set ID. Google says it uses these categories for advertising, analytics and fraud prevention and encrypts this data in transit with TLS. This app does not request location permission; it also disables GMA's optional collection of Android coarse location. GMA's Advertising ID use remains enabled in this release.</p>
+  <p>Google receives these data to serve, measure and protect ads. Depending on your UMP choices and location, ads may be personalized, non-personalized or limited. The app does not send your session history, settings or listening impressions to Google or to a developer-operated server. These statements cover version 0.1.2 (code 3); the Play Data Safety section describes the SDK data categories used by this release.</p>
+  <p>Google's current information: <a href="https://developers.google.com/admob/android/next-gen/privacy/play-data-disclosure">GMA Next-Gen Play data disclosure</a>, <a href="https://developers.google.com/admob/android/next-gen/privacy">UMP privacy and consent setup</a>, <a href="https://developers.google.com/admob/android/privacy/gdpr">EEA, UK and Switzerland disclosures</a>, <a href="https://developers.google.com/admob/android/privacy/us-iab-support">US state disclosures</a>, and <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
   <h2>Retention and choices</h2>
-  <p>Your local settings, history and listening impressions remain in the app until you clear app storage or uninstall it. The Release app does not store advertising consent choices because it does not include UMP. This Release does not request or use Advertising ID.</p>
+  <p>Your local settings, history and listening impressions remain in the app until you clear app storage or uninstall it. UMP stores consent information locally and refreshes it with Google. Where UMP says privacy options are required, you can open them in Settings and change your choices.</p>
 
   <h2>Children</h2>
   <p>The app is a general audio utility and is not designed for children. The intended Google Play target audience is adults aged 18 and older.</p>
